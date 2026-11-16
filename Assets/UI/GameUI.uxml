@@ -1,0 +1,15 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <ui:Template name="NPCDialogue" src="NPCDialogue.uxml" />
+    <ui:Template name="EndScreen" src="EndScreen.uxml" />
+    <ui:VisualElement name="HealthBarBackground" picking-mode="Ignore" style="flex-grow: 0; width: 18%; height: 15%; margin-left: 2%; margin-top: 2%; -unity-background-scale-mode: scale-to-fit; background-image: url(&quot;project://database/Assets/_2DAdventureGame/Art/Ruby/UI/UIHealthFrame.png?fileID=2800000&amp;guid=e04807cd45105ec409b00463fe6ab7b1&amp;type=3#UIHealthFrame&quot;);">
+        <ui:VisualElement name="HealthBarContainer" picking-mode="Ignore" style="position: absolute; left: 41.5%; top: 31.5%; width: 54.5%; height: 31.5%;">
+            <ui:VisualElement name="HealthBar" picking-mode="Ignore" style="width: 100%; height: 100%; -unity-background-scale-mode: stretch-to-fill; background-image: url(&quot;project://database/Assets/_2DAdventureGame/Art/Ruby/UI/UIHealthBar.png?fileID=2800000&amp;guid=be3322f3a1dbc6e44b25b63f3bb91e16&amp;type=3#UIHealthBar&quot;);" />
+        </ui:VisualElement>
+        <ui:VisualElement name="CharacterPortrait" picking-mode="Ignore" style="position: absolute; left: 5.5%; top: 7%; width: 44%; height: 82%; -unity-background-scale-mode: scale-to-fit; background-image: url(&quot;project://database/Assets/_2DAdventureGame/Art/Ruby/UI/CharacterPortrait.png?fileID=2800000&amp;guid=374193bc7008fa34ab9b2bbca376937b&amp;type=3#CharacterPortrait&quot;);" />
+    </ui:VisualElement>
+    <ui:VisualElement name="RobotCounter" picking-mode="Ignore" style="position: absolute; right: 2%; top: 3%; width: 260px; height: 90px; -unity-background-scale-mode: stretch-to-fill; background-image: url(&quot;project://database/Assets/_2DAdventureGame/Art/UICounterBar.png?fileID=2800000&amp;guid=4bb9e5210d4bc484ab335c62e1e0ffd3&amp;type=3#UICounterBar&quot;);">
+        <ui:Label name="CounterLabel" text="0 / 0" picking-mode="Ignore" style="flex-grow: 1; font-size: 42px; color: rgb(255, 255, 255); -unity-font-style: bold; -unity-text-align: middle-center; -unity-font-definition: url(&quot;project://database/Assets/_2DAdventureGame/Tutorial_Demo/TextMesh%20Pro/Fonts/LiberationSans.ttf?fileID=12800000&amp;guid=e3265ab4bf004d28a9537516768c1c75&amp;type=3#LiberationSans&quot;);" />
+    </ui:VisualElement>
+    <ui:Instance template="NPCDialogue" name="NPCDialogue" picking-mode="Ignore" style="position: absolute; top: 70%; right: 10%; bottom: 0; left: 10%;" />
+    <ui:Instance template="EndScreen" name="EndScreen" picking-mode="Ignore" style="position: absolute; top: 0; right: 0; bottom: 0; left: 0;" />
+</ui:UXML>
